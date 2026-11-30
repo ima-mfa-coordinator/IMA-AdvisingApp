@@ -57,6 +57,8 @@
     color: var(--paper); padding: 6px 14px; border-radius: 2px; cursor: pointer;
   }
   .switch-btn:hover { border-color: white; }
+  a.sheet-link { text-decoration: none; display: inline-block; background: var(--accent); border-color: var(--accent); }
+  a.sheet-link:hover { opacity: 0.85; }
 
   .content { max-width: 960px; margin: 0 auto; padding: 28px 20px 60px; }
 
@@ -271,6 +273,7 @@
       <button class="switch-btn" onclick="switchTab('students')" id="tabStudents" style="opacity:1">My Students</button>
       <button class="switch-btn" onclick="switchTab('fill')" id="tabFill">Class Fill</button>
       <button class="switch-btn" onclick="switchTab('schedule')" id="tabSchedule">Full Schedule</button>
+      <a class="switch-btn sheet-link" href="https://docs.google.com/spreadsheets/d/1mhUSZlyOjWndzIeMRboV_dpwhLlYgHtM2LPYweMJOmA/edit" target="_blank" rel="noopener noreferrer">Advising Tracker ↗</a>
       <button class="switch-btn" onclick="switchAdvisor()">Switch advisor</button>
     </div>
   </div>
